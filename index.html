@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Benedict Musyoki Portfolio</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="mediaqueries.css" />
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <h2 class="nav-logo">Benedict Musyoki</h2>
+
+    <ul class="nav-menu">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- MOBILE NAV -->
+  <nav id="hamburger-nav">
+    <div class="logo">Benedict Musyoki</div>
+
+    <div class="hamburger-menu">
+      <div class="hamburger-icon" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </div>
+
+      <ul class="menu-links">
+        <li><a href="#home" onclick="toggleMenu()">Home</a></li>
+        <li><a href="#about" onclick="toggleMenu()">About</a></li>
+        <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
+        <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+        <li><a href="#skills" onclick="toggleMenu()">Skills</a></li>
+        <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="hero-container">
+    <div class="hero-content">
+
+      <div class="hero-image-wrapper">
+        <img src="./assets/profile.jpg" class="hero-photo" />
+      </div>
+
+      <div class="hero-text">
+        <p class="hero-small">HELLO, I'M</p>
+        <h1 class="hero-name">Benedict Musyoki</h1>
+        <p class="hero-role">IT Student</p>
+
+        <div class="hero-buttons">
+          <button class="btn-outline"
+            onclick="window.open('https://drive.google.com/file/d/1ifC2RTZIUrVY-yoFueY_82DwsdZ0B2us/view?usp=sharing')">
+            View CV
+          </button>
+
+          <button class="btn-gradient" onclick="location.href='#contact'">
+            Contact Info
+          </button>
+        </div>
+
+        <div class="hero-icons">
+          <img src="./assets/linkedin.png" class="social-icon"
+            onclick="location.href='https://linkedin.com/in/benedict-musyoki'">
+
+          <img src="./assets/github.png" class="social-icon"
+            onclick="location.href='https://github.com/The-Meeks'">
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about">
+    <h1 class="title">About <span style="color:#6366f1">Me</span></h1>
+
+    <div class="about-grid">
+
+      <div class="about-left">
+        <h2 class="big-heading">IT Student & Software Developer</h2>
+
+        <p class="about-text">
+          I am a passionate IT student with strong interest in full-stack development, system design,
+          networking, mobile apps and solving real-world problems using technology.
+        </p>
+
+        <p class="about-text">
+          I enjoy building fast, responsive, visually appealing systems using modern tools and frameworks.
+        </p>
+
+        <div class="about-info">
+          <p><strong>Name:</strong> Benedict Musyoki</p>
+          <p><strong>Email:</strong> benedictmusyoki254@gmail.com</p>
+          <p><strong>Phone:</strong> +254 740 175 535</p>
+          <p><strong>Languages:</strong> English, Kiswahili</p>
+        </div>
+      </div>
+
+      <div class="about-right">
+        <div class="skill-card">
+          <div class="skill-icon">FD</div>
+          <h3>Frontend Development</h3>
+          <p>Responsive UI with modern frameworks</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">BD</div>
+          <h3>Backend Development</h3>
+          <p>APIs, logic and databases</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">MB</div>
+          <h3>Mobile Apps</h3>
+          <p>Android with modern designs</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">NW</div>
+          <h3>Networking</h3>
+          <p>Configuration & troubleshooting</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+ <!-- WORK EXPERIENCE SECTION -->
+<section id="experience">
+  <h1 class="title">Work <span style="color:#6366f1">Experience</span></h1>
+
+  <div class="experience-wrapper">
+
+    <!-- JOB 1 -->
+    <div class="experience-card">
+      <div class="exp-header">
+        <h2 class="exp-title">IT Intern</h2>
+        <span class="exp-date">Feb 2025 – Apr 2025</span>
+      </div>
+
+      <h3 class="exp-company">Kenya Institute of Curriculum Development (KICD)</h3>
+
+      <ul class="exp-list">
+        <li>Provided first-line support, troubleshooting and resolving 70+ hardware/software issues, reducing downtime for staff.</li>
+        <li>Developed and tested 2 internal web applications that streamlined requisition and administrative processes.</li>
+        <li>Supported the IT team in managing databases and performing routine backups, ensuring zero data loss incidents during the period.</li>
+        <li>Assisted in configuring and maintaining the institutional network, improving connectivity for 200+ users.</li>
+        <li>Installed, updated, and secured 50+ workstations, enhancing system reliability and data safety.</li>
+      </ul>
+    </div>
+
+    <!-- JOB 2 -->
+    <div class="experience-card">
+      <div class="exp-header">
+        <h2 class="exp-title">IT Trainee</h2>
+        <span class="exp-date">Jan 2023 – Mar 2023</span>
+      </div>
+
+      <h3 class="exp-company">Dedan Kimathi University of Technology</h3>
+
+      <ul class="exp-list">
+        <li>Resolved 100+ technical issues in university computer labs, minimizing downtime for students and staff.</li>
+        <li>Installed and configured 20+ software applications, ensuring system compatibility and smooth operations.</li>
+        <li>Assisted in configuring and monitoring the campus network, improving connectivity for 500+ users.</li>
+        <li>Supported IT staff in upgrading and maintaining 50+ computer systems, boosting system reliability.</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <h1 class="title">My <span style="color:#6366f1">Projects</span></h1>
+
+    <div class="project-grid">
+      <div class="project-card">
+        <h2>Attendance System</h2>
+        <p>A mobile-based system for marking attendance.</p>
+        <div class="tag-box">
+          <span>Java</span><span>XML</span><span>Firebase</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <h2>Requisition System</h2>
+        <p>A system that streamlines how employees request items or services in a company.</p>
+        <div class="tag-box">
+          <span>PHP</span><span>CSS</span><span>MySQL</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <h2>Online Storage Rental System</h2>
+        <p>A web platform for renting storage units where customers can browse available storage spaces, compare prices, and make reservations online.</p>
+        <div class="tag-box">
+          <span>PHP</span><span>HTML</span><span>CSS</span><span>MySQL</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TECHNICAL SKILLS (NEW ONLY) -->
+  <section id="skills">
+    <h1 class="title">Technical <span style="color:#6366f1">Skills</span></h1>
+
+    <div class="tech-skills-grid">
+
+      <div>
+        <h2 class="skill-category">Programming Languages</h2>
+        <div class="skill-tags">
+          <span>Python</span><span>SQL</span><span>Java</span><span>C++</span><span>JavaScript</span>
+        </div>
+
+        <h2 class="skill-category">Databases</h2>
+        <div class="skill-tags">
+          <span>MySQL</span><span>Firebase</span><span>SQL Server</span>
+        </div>
+
+        <h2 class="skill-category">Data Visualization</h2>
+        <div class="skill-tags">
+          <span>Matplotlib</span><span>Seaborn</span>
+        </div>
+
+        <h2 class="skill-category">Soft Skills</h2>
+        <div class="skill-tags">
+          <span>Problem-Solving & Critical Thinking</span>
+          <span>Analytical & Research Skills</span>
+          <span>Communication & Collaboration</span>
+          <span>Project Management</span>
+        </div>
+      </div>
+
+      <div>
+        <h2 class="skill-category">Data Science & AI</h2>
+        <div class="skill-tags">
+          <span>Machine Learning</span>
+          <span>Deep Learning</span>
+          
+        </div>
+
+        <h2 class="skill-category">Web Development</h2>
+        <div class="skill-tags">
+          <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Flask</span>
+        </div>
+
+        <h2 class="skill-category">Cloud & Tools</h2>
+        <div class="skill-tags">
+          <span>Google Cloud</span>
+          <span>Jupyter Notebook</span>
+          <span>Git/GitHub</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact">
+    <h1 class="title">Let's <span style="color:#6366f1">Connect</span></h1>
+
+    <div class="contact-wrapper">
+
+      <div class="contact-left">
+        <p class="contact-intro">
+          I'm currently looking for new opportunities.
+          Feel free to contact me through any of these channels.
+        </p>
+
+        <div class="contact-item">
+          <div class="contact-icon email-icon"></div>
+          <div>
+            <h3>Email</h3>
+            <a href="mailto:benedictmusyoki254@gmail.com" class="contact-link">benedictmusyoki254@gmail.com</a>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon phone-icon"></div>
+          <div>
+            <h3>Phone</h3>
+            <a href="tel:+254740175535" class="contact-link">+254 740 175 535</a>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon linkedin-icon"></div>
+          <div>
+            <h3>LinkedIn</h3>
+            <a href="https://linkedin.com/in/benedict-musyoki" class="contact-link">
+              linkedin.com/in/benedict-musyoki
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon github-icon"></div>
+          <div>
+            <h3>GitHub</h3>
+            <a href="https://github.com/The-Meeks" class="contact-link">
+              github.com/The-Meeks
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-right">
+        <h2 class="ref-title">References</h2>
+
+        <div class="reference-block">
+          <h3>Johnson Chege</h3>
+          <p>Senior Officer, ICT </p>
+          <p>Email: jchege@kicd.ac.ke</p>
+          <p>Phone: +254 726 974848</p>
+        </div>
+
+        <div class="reference-block">
+          <h3>Daniel Kitavi</h3>
+          <p>Email: kitavid172@gmail.com</p>
+          <p>Phone: +254 727 538755</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Benedict Musyoki. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+/* =========================
+   RESPONSIVE BREAKPOINTS
+   ========================= */
+
+@media screen and (max-width: 1200px) {
+  section {
+    padding: 4rem 8%;
+  }
+
+  .hero-content {
+    gap: 3rem;
+  }
+}
+
+@media screen and (max-width: 900px) {
+
+  /* Show mobile navbar */
+  .navbar {
+    display: none;
+  }
+  #hamburger-nav {
+    display: flex;
+  }
+
+  .hero-container {
+    padding: 4rem 5%;
+    text-align: center;
+  }
+
+  .hero-content {
+    flex-direction: column;
+  }
+
+  .hero-image-wrapper {
+    width: 260px;
+    height: 260px;
+  }
+
+  .about-grid,
+  .project-grid,
+  .tech-skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .exp-card {
+    flex-direction: column;
+  }
+
+  .contact-wrapper {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media screen and (max-width: 600px) {
+
+  section {
+    padding: 3.5rem 6%;
+  }
+
+  .hero-name {
+    font-size: 2.3rem;
+  }
+
+  .hero-role {
+    font-size: 1.2rem;
+  }
+
+  .skill-card,
+  .contact-right {
+    padding: 1.4rem;
+  }
+
+  .skill-category {
+    font-size: 1.2rem;
+  }
+
+  .skill-tags span {
+    font-size: 0.85rem;
+    padding: 0.4rem 0.9rem;
+  }
+}
+@media screen and (max-width: 768px) {
+  .exp-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.3rem;
+  }
+
+  .exp-date {
+    font-size: 0.85rem;
+  }
+}
